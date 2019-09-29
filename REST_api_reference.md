@@ -1,6 +1,6 @@
 # API Reference
 
-#### For the signature rules, please refer to [the signature rules specification document]](https://github.com/bw-exchange/api_docs_cn/wiki/REST-API-%E7%AD%BE%E5%90%8D%E8%AE%A4%E8%AF%81(%E9%87%8D%E8%A6%81%EF%BC%8C%E8%AF%B7%E4%BB%94%E7%BB%86%E9%98%85%E8%AF%BB))
+#### For the signature rules, please refer to [the signature rules specification document](https://github.com/bw-exchange/api_docs_cn/wiki/REST-API-%E7%AD%BE%E5%90%8D%E8%AE%A4%E8%AF%81(%E9%87%8D%E8%A6%81%EF%BC%8C%E8%AF%B7%E4%BB%94%E7%BB%86%E9%98%85%E8%AF%BB))
 
 
 ### The interface list
@@ -46,7 +46,7 @@
 |resMsg.method|false|string|||
 
 
-## 市场行情
+## The market
 
 ### Interface description: get K line data
 #### Interface type: GET
@@ -55,7 +55,7 @@
  
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 |marketId       |true          |int    |Transfer market id or market name|||
 | marketName    |false          |string    |Transfer market id or market name|||
@@ -104,7 +104,7 @@
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | marketId      |true           |int    |Transfer market id or market name|||
 | marketName    |false          |string |Transfer market id or market name|||
@@ -144,7 +144,7 @@
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | marketId      |true          |int    |Transfer market id or market name|||
 | marketName    |false          |string    |Transfer market id or market name|||
@@ -184,7 +184,7 @@
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | marketId      |true          |int    |Transfer market id or market name|||
 | marketName    |false          |string    |Transfer market id or market name|||
@@ -311,7 +311,7 @@
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | pageSize      |false          |int    |Number of lines per page|||
 | pageNum    |false          |int    | Page number |||
@@ -349,7 +349,7 @@
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | amount      |true          |int    |Order quantity|||
 | type    |true          |int    |Buying or selling direction ||0:sell,1:buy|
@@ -382,7 +382,7 @@
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | entrustId      |true          |int    |Order id|||
 | marketId    |true          |string    |The market id |||
@@ -414,7 +414,7 @@ https://www.bw.com/exchange/entrust/controller/website/EntrustController/getEntr
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | marketId    |true          |string    |The market id |||
 | entrustId    |true          |string    |Order id |||
@@ -461,7 +461,7 @@ https://www.bw.com/exchange/entrust/controller/website/EntrustController/getUser
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | marketId    |true          |string    |The market id |||
 | pageSize      |true          |int    |Number of lines per page
@@ -516,7 +516,7 @@ https://www.bw.com/exchange/entrust/controller/website/EntrustController/getUser
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | marketId    |true          |string    |The market id |||
 | pageIndex    |true          |int    |Page number |||
@@ -571,7 +571,7 @@ https://www.bw.com/exchange/entrust/controller/website/EntrustController/getUser
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | currencyTypeName    |true          |string    |Token name |||
 
@@ -594,12 +594,12 @@ Memo format, such as EOS
 }
 ```
 ```
-非memo 格式，如：BTC
+Non-memo format, such as: BTC
 
 {
     "datas":{
-        "isMemo":false,                                 // 是否为memo 格式，false：否，true ：是
-        "address":"1Atxn1snU7kdPYUskdsTQ14tsZxNdLbwtq"  // 充币地址
+        "isMemo":false,                                 // Memo format false: no, true: yes
+        "address":"1Atxn1snU7kdPYUskdsTQ14tsZxNdLbwtq"  // Deposit address
     },
     "resMsg":{
         "message":"success !",
@@ -616,7 +616,7 @@ Memo format, such as EOS
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | currencyTypeName    |true          |string    |Token name |||
 | sort    |false          |int    |Whether sorting ||1: ascending sorting|
@@ -666,7 +666,7 @@ https://www.bw.com/exchange/fund/controller/website/fundwebsitecontroller/getwit
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | currencyId    |true          |string    |Token ID |||
 | pageIndex    |true          |string    |Page number|||
@@ -714,7 +714,7 @@ https://www.bw.com/exchange/fund/controller/website/fundwebsitecontroller/getpay
 
 #### Request parameters:
 
-|Parameter name|	Required	|Type|	Description|	Value range|
+|Parameter name|	Required	|Type|	Description|Default|	Value range|
 |---------------|---------------|-------|-------|-------|-------|
 | currencyId    |true          |string    |Token ID |||
 | tab    |true          |string    |Withdrawal status ||All: all, wait: submitted, not audited, success: auditing passed, fail: auditing failed, cancel: the user takes the initiative to cancel|
