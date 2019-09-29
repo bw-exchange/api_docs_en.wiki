@@ -33,7 +33,7 @@ The advantages brought by the above WebSocket protocol make it very suitable for
 |Market Tickers|ALL_TRADE_STATISTIC_24H |ADD/DEL|Subscribe to the 24-hour Ticker data for all trading pairs|
 |Market Tickers-single-market|$marketId_TRADE_STATISTIC_24H |ADD/DEL|Subscribe to a single trading pair of 24-hour Ticker data based on the market id|
 
-* $marketId:  marketId, which can be obtained from [the market list access interface](https://github.com/bw-exchange/api_docs_cn/wiki/REST-API-Reference#%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0-%E8%8E%B7%E5%8F%96%E5%B8%81%E7%A7%8D%E5%88%97%E8%A1%A8)
+* $marketId:  marketId, which can be obtained from API: [getWebById](https://github.com/bw-exchange/api_docs_cn/wiki/REST-API-Reference#%E6%8E%A5%E5%8F%A3%E6%8F%8F%E8%BF%B0-%E8%8E%B7%E5%8F%96%E5%B8%81%E7%A7%8D%E5%88%97%E8%A1%A8)
 * $klineType: K line period, optional value: 1M, 5M, 15M, 30M, 1H, 1D.
 * $symbol：trade pair, the name of the trade pair corresponding to marketId, such as BTC_USDT...
 ### Technical support
