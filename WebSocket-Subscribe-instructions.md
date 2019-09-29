@@ -7,8 +7,8 @@ The advantages brought by the above WebSocket protocol make it very suitable for
 
 ### 1.Address 
 * Mainland China users: wss://kline.bw.io/websocket
-* Non-mainland Chinese users please users: wss://kline.bw.com/websocket
-### 2.Subscribe illustration
+* Non-mainland Chinese users: wss://kline.bw.com/websocket
+### 2.Subscribe instructions
 * Data that supports subscriptions: KLine, Market Depth, Trade, Ticker.
 * Push mechanism is the first full amount of data, after which new data is pushed incrementally.
 * #### Parameter structure:
