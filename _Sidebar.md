@@ -3,7 +3,7 @@
 
 ## WebSocket market, trade push API
 
-* [Subscribe illustration](https://github.com/bw-exchange/api_docs_cn/wiki/WebSocket-API-%E8%AE%A2%E9%98%85%E8%AF%B4%E6%98%8E)
+* [Subscribe instructions](https://github.com/bw-exchange/api_docs_cn/wiki/WebSocket-API-%E8%AE%A2%E9%98%85%E8%AF%B4%E6%98%8E)
 * [API Reference](https://github.com/bw-exchange/api_docs_cn/wiki/WebSocket-API-Reference)
 * [Error code](https://github.com/bw-exchange/api_docs_cn/wiki/WebSocket-API-%E9%94%99%E8%AF%AF%E7%A0%81)
 * Code sample: [Java](https://github.com/bw-exchange/api/tree/master/java) [Python](https://github.com/bw-exchange/api/tree/master/python) [Nodejs](https://github.com/bw-exchange/api_docs_cn/blob/master/nodejsDemo/websocketDemo.js)
