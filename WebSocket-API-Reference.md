@@ -1,4 +1,4 @@
-# WebSocket API Reference
+
 ## Subscribe KLine data $marketId_KLINE_$klineType_$symbol
 
 After successfully establishing a connection with WebSocket API, send data in the following format to the Server to subscribe to the data:
