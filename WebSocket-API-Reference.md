@@ -13,7 +13,7 @@ After successfully establishing a connection with WebSocket API, send data in th
 ##
 
 
-|Parameter name|Required|Type|Description|Default|Value range|
+|Params|Required|Type|Description|Default|Value range|
 |-----|-------|--------|---------|-------|-------|
 |marketId|true|int|The market id corresponding to the transaction pair| |Such as:281...|
 |klineType|true|string|K line cycle| |1M, 5M, 15M, 30M, 1H, 1D|
