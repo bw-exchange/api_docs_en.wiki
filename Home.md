@@ -2,7 +2,7 @@
 
 Please refer to the "user center - API Settings" page for apikey application and modification.
 
-Please refer to the [**FAQ**](https://github.com/bw-exchange/api_docs_cn/issues) for frequently asked questions.
+Please refer to the [**Issues**](https://github.com/bw-exchange/api_docs_en/issues) for frequently asked questions.
 
 ##
 
