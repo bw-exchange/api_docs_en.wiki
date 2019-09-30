@@ -98,7 +98,7 @@ After successfully establishing a connection with WebSocket API, send data in th
 
 
 
-|Parameter name|Required|Type|Description|Default|Value range|
+|Params|Required|Type|Description|Default|Value range|
 |-----|-------|--------|---------|-------|-------|
 |marketId|true|int|The market id corresponding to the transaction pair| |Such as:281...|
 |symbol|true|string|Transaction pair, the name of the transaction pair corresponding to marketId| |Such as:BTC_USDT,...|
@@ -189,7 +189,7 @@ After successfully establishing a connection with WebSocket API, send data in th
 
 
 
-|Parameter name|Required|Type|Description|Default|Value range|
+|Params|Required|Type|Description|Default|Value range|
 |-----|-------|--------|---------|-------|-------|
 |marketId|true|int|The market id corresponding to the transaction pair| |Such as:281...|
 |symbol|true|string|Trading pair| |Such as:BTC_USDT,...|
@@ -263,7 +263,7 @@ After successfully establishing a connection with WebSocket API, send data in th
 
 
 
-|Parameter name|Required|Type|Description|Default|Value range|
+|Params|Required|Type|Description|Default|Value range|
 |-----|-------|--------|---------|-------|-------|
 |dataSize|false|int|Data size||0<=dataSize<=50;At 0 or no transmission, only 1 data will be pushed|
 
@@ -337,7 +337,7 @@ After successfully establishing a connection with WebSocket API, send data in th
 ##
 
 
-|Parameter name|Required|Type|Description|Default|Value range|
+|Params|Required|Type|Description|Default|Value range|
 |-----|-------|--------|---------|-------|-------|
 |marketId|true|int|The market id corresponding to the transaction pair| |Such as:281...|
 |dataSize|false|int|Data size||0<=dataSize<=50; At 0 or no transmission, only 1 data will be pushed|
