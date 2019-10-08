@@ -1,5 +1,5 @@
 ## Introduction
-Please refer to the "user center - API Settings" page for apikey application and modification. Where the AccessKey is the API AccessKey and SecretKey is the key that the user signs the request (visible only when the request is made).
+Please refer to the "User Center - API Setting" page for apikey application and modification. Where the AccessKey is the API AccessKey and SecretKey is the key that the user signs the request (visible only when the request is made).
 
 **Important: these two keys are closely related to account security and should not be disclosed to others at any time.**
 
