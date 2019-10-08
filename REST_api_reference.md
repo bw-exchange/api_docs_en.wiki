@@ -162,7 +162,7 @@
             "T",          //Data type, Trade data
             "281",        //The market id
             "1569303302", //Timestamp
-            "BTC_USDT",   //Trading pair
+            "BTC_USDT",   //Symbol
             "ask",        //Trade direction, ask: selling, bit: buying
             "9745.08",    //price
             "0.0026"      //amount
@@ -239,7 +239,7 @@
 {
     "datas": [
         {   "marketId":"281",          //The market id
-            "name":"btc_usdt",         //Trading pair name
+            "name":"btc_usdt",         //Symbol
             "leverType":"1",           //Trade type, 1:sopt,2:margin
             "buyerCurrencyId":"11",    //Buyer's token id
             "sellerCurrencyId":"2",    //Seller's token id
