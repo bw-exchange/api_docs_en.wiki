@@ -15,7 +15,7 @@ After successfully establishing a connection with WebSocket API, send data in th
 
 |Params|Required|Type|Description|Default|Value range|
 |-----|-------|--------|---------|-------|-------|
-|marketId|true|int|The market id corresponding to the transaction pair| |Such as:281...|
+|marketId|true|int|The market id corresponding to the symbol| |Such as:281...|
 |klineType|true|string|K line cycle| |1M, 5M, 15M, 30M, 1H, 1D|
 |symbol|true|string|Symbol| |Such as:BTC_USDT,......|
 |dataSize|false|int|Data size||0 < = dataSize < = 500; At 0 or no transmission, only 1 data will be pushed|
@@ -100,8 +100,8 @@ After successfully establishing a connection with WebSocket API, send data in th
 
 |Params|Required|Type|Description|Default|Value range|
 |-----|-------|--------|---------|-------|-------|
-|marketId|true|int|The market id corresponding to the transaction pair| |Such as:281...|
-|symbol|true|string|Transaction pair, the name of the transaction pair corresponding to marketId| |Such as:BTC_USDT,...|
+|marketId|true|int|The market id corresponding to the symbol| |Such as:281...|
+|symbol|true|string|Symbol, the name of the symbol corresponding to marketId| |Such as:BTC_USDT,...|
 |dataSize|false|int|Data size||0 < = dataSize < = 500; At 0 or no transmission, only 1 data will be pushed|
 
 >Buy and sell each at most 50 pieces, the subsequent version of the full volume data may be issued several times, after receiving the full volume data empty-replace all the disk.
@@ -191,8 +191,8 @@ After successfully establishing a connection with WebSocket API, send data in th
 
 |Params|Required|Type|Description|Default|Value range|
 |-----|-------|--------|---------|-------|-------|
-|marketId|true|int|The market id corresponding to the transaction pair| |Such as:281...|
-|symbol|true|string|Trading pair| |Such as:BTC_USDT,...|
+|marketId|true|int|The market id corresponding to the symbol| |Such as:281...|
+|symbol|true|string|Symbol| |Such as:BTC_USDT,...|
 |dataSize|false|int|Data size||0<=dataSize<=50;At 0 or no transmission, only 1 data will be pushed|
 
 >Full volume data up to 50
@@ -339,7 +339,7 @@ After successfully establishing a connection with WebSocket API, send data in th
 
 |Params|Required|Type|Description|Default|Value range|
 |-----|-------|--------|---------|-------|-------|
-|marketId|true|int|The market id corresponding to the transaction pair| |Such as:281...|
+|marketId|true|int|The market id corresponding to the symbol| |Such as:281...|
 |dataSize|false|int|Data size||0<=dataSize<=50; At 0 or no transmission, only 1 data will be pushed|
 
 >There is no difference between full and incremental data, only one format.
