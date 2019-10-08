@@ -17,7 +17,7 @@ After successfully establishing a connection with WebSocket API, send data in th
 |-----|-------|--------|---------|-------|-------|
 |marketId|true|int|The market id corresponding to the transaction pair| |Such as:281...|
 |klineType|true|string|K line cycle| |1M, 5M, 15M, 30M, 1H, 1D|
-|symbol|true|string|Trading pair| |Such as:BTC_USDT,......|
+|symbol|true|string|Symbol| |Such as:BTC_USDT,......|
 |dataSize|false|int|Data size||0 < = dataSize < = 500; At 0 or no transmission, only 1 data will be pushed|
 
 
@@ -44,7 +44,7 @@ Examples of successful return of subscription data:：
     [
         "K",         //Data type, K line
         "281",       //The market id
-        "btc_usdt",  //Trading pair
+        "btc_usdt",  //Symbol
         "1569312900",//Timestamp
         "9743.7",    //Open
         "9747.95",   //High
@@ -66,7 +66,7 @@ Examples of successful return of subscription data:：
 [
         "K",          //Data type, K line
         "281",        //The market id
-        "btc_usdt",   //Trading pair
+        "btc_usdt",   //Symbol
         "1569312000", //Timestamp
         "9754.22",    //Open
         "9766.21",    //High
@@ -130,7 +130,7 @@ Examples of successful return of subscription data:
     [
         "AE",                 //Data type, full amount Market Depth
         "281",                //The market id
-        "BTC_USDT",           //Trading pair
+        "BTC_USDT",           //Symbol
         "1569313206",         //Timestamp
         {
             "asks":           //The selling
@@ -164,7 +164,7 @@ Examples of successful return of subscription data:
     "E",         //Data type，Market Depth
     "281",       //The market id
     "1569313265",//Timestamp
-    "BTC_USDT",  //Thrading pair
+    "BTC_USDT",  //Symbol
     "ASK",       //Type, ASK: sell data, BID: buy data
     "9832.63",   //price
     "3.6794"     //amount, if the amount is 0, this data has been deleted in depth
@@ -220,7 +220,7 @@ Examples of successful return of subscription data:
         "T",         //Data type, full Trade data
         "281",       //The market id
         "1569313211",//Timestamp
-        "BTC_USDT",  //Trading pair
+        "BTC_USDT",  //Symbol
         "ask",       //Type, ask: Selling order, bid: Buying order
         "9735.95",   //price
         "0.0008"     //amount
@@ -237,7 +237,7 @@ Examples of successful return of subscription data:
     "T",         //Data type, incremental Trade data
     "281",       //The market id
     "1569313214",//Timestamp
-    "BTC_USDT",  //Trading pair
+    "BTC_USDT",  //Symbol
     "bid",       //Type, ask: Selling order, bid: Buying order
     "9739.18",   //price
     "0.1991"     //amount
