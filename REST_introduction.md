@@ -2,7 +2,7 @@
 
 BW provides users with a complete set of API, can help users quickly access to the BW trading system, to achieve programmed trading.
 
-#### 1.Domain address
+#### 1.The root url:
 * Mainland China users:https://www.bw.io/
 * Non-mainland Chinese users:https://www.bw.com/
 
