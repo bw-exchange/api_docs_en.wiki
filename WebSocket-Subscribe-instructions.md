@@ -27,7 +27,7 @@ The advantages brought by the above WebSocket protocol make it very suitable for
 
 |Subscribed datas|dataType|action|Description|
 |-----|-------|--------|---------|
-|kline|$marketId_KLINE_$klineType_$symbol |ADD/DEL|According to the cycle, subscribe to the K line data of the symbol|
+|Kline|$marketId_KLINE_$klineType_$symbol |ADD/DEL|According to the cycle, subscribe to the K line data of the symbol|
 |Market Depth|$marketId_ENTRUST_ADD_$symbol |ADD/DEL|Based on the symbol, subscribe to the depth data of the trading pair |
 |Trade Detail|$marketId_TRADE_$symbol |ADD/DEL|Based on the symbol, subscribe to the bargain data of the symbol|
 |Market Tickers|ALL_TRADE_STATISTIC_24H |ADD/DEL|Subscribe to the 24-hour Ticker data for all symbols|
