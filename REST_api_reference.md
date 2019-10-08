@@ -74,7 +74,7 @@
         [
             "K",          //Data type, K line 
             "281",        //The market id
-            "btc_usdt",   //Trading pair
+            "btc_usdt",   //Symbol
             "1569302520", //Timestamp
             "9741.6",     //Open
             "9741.7",     //High
