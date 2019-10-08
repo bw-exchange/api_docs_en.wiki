@@ -45,7 +45,7 @@ If your BW spot account meets the requirements of **Level 2**, please provide th
 
 ## REST market, trading API
 
-> Domain address: https://www.bw.com
+> The root url is: https://www.bw.com
 
 * [REST API request specification](https://github.com/bw-exchange/api_docs_en/wiki/REST_introduction)
 * [Signature authentication (important, please read carefully)](https://github.com/bw-exchange/api_docs_en/wiki/REST_authentication)
