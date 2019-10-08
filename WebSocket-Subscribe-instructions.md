@@ -27,14 +27,14 @@ The advantages brought by the above WebSocket protocol make it very suitable for
 
 |Subscribed datas|dataType|action|Description|
 |-----|-------|--------|---------|
-|kline|$marketId_KLINE_$klineType_$symbol |ADD/DEL|According to the cycle, subscribe to the K line data of the trading pair|
-|Market Depth|$marketId_ENTRUST_ADD_$symbol |ADD/DEL|Based on the trading pair, subscribe to the depth data of the trading pair |
-|Trade Detail|$marketId_TRADE_$symbol |ADD/DEL|Based on the trading pair, subscribe to the bargain data of the trading pair|
-|Market Tickers|ALL_TRADE_STATISTIC_24H |ADD/DEL|Subscribe to the 24-hour Ticker data for all trading pairs|
-|Market Tickers-single-market|$marketId_TRADE_STATISTIC_24H |ADD/DEL|Subscribe to a single trading pair of 24-hour Ticker data based on the market id|
+|kline|$marketId_KLINE_$klineType_$symbol |ADD/DEL|According to the cycle, subscribe to the K line data of the symbol|
+|Market Depth|$marketId_ENTRUST_ADD_$symbol |ADD/DEL|Based on the symbol, subscribe to the depth data of the trading pair |
+|Trade Detail|$marketId_TRADE_$symbol |ADD/DEL|Based on the symbol, subscribe to the bargain data of the symbol|
+|Market Tickers|ALL_TRADE_STATISTIC_24H |ADD/DEL|Subscribe to the 24-hour Ticker data for all symbols|
+|Market Tickers-single-market|$marketId_TRADE_STATISTIC_24H |ADD/DEL|Subscribe to a single symbol of 24-hour Ticker data based on the market id|
 
 * $marketId:  marketId, which can be obtained from API: [getWebById]()
 * $klineType: K line period, optional value: 1M, 5M, 15M, 30M, 1H, 1D.
-* $symbol：trade pair, the name of the trade pair corresponding to marketId, such as BTC_USDT...
+* $symbol：trade pair, the name of the symbol corresponding to marketId, such as BTC_USDT...
 ### Technical support
 * Technology discussion group: [telegram](https://t.me/api_bw_com)  (please specify uid and programming language when adding groups), we will try our best to help you answer questions.
