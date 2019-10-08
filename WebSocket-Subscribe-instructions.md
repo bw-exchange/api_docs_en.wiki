@@ -35,6 +35,6 @@ The advantages brought by the above WebSocket protocol make it very suitable for
 
 * $marketId:  marketId, which can be obtained from API: [getWebById]()
 * $klineType: K line period, optional value: 1M, 5M, 15M, 30M, 1H, 1D.
-* $symbol：trade pair, the name of the symbol corresponding to marketId, such as BTC_USDT...
+* $symbol：symbol, the name of the symbol corresponding to marketId, such as BTC_USDT...
 ### Technical support
 * Technology discussion group: [telegram](https://t.me/api_bw_com)  (please specify uid and programming language when adding groups), we will try our best to help you answer questions.
