@@ -387,7 +387,7 @@
 | entrustId      |true          |int    |Order id|||
 | marketId    |true          |string    |The market id |||
 
-> The withdrawal interface of BW is asynchronous. If the withdrawal is successful, please call the order status inquiry interface for final confirmation.
+> The cancelOrder interface of BW is asynchronous. If cancelOrder is successful, please call the order status inquiry interface for final confirmation.
 
 #### Response:
 
