@@ -15,7 +15,7 @@ A legitimate request consists of the following parts:
 
 * API Access Key (**Apiid**) : Access Key in the API Key you applied for.
 * SignatureMethod: the user calculates the signature based on MD5.
-* **Timestamp**: the time you made the request (HKTtime zone), with a 13-bit **millisecond** value. Such as: 1569392170954. Including this value in the query request helps prevent third parties from intercepting your request.
+* **Timestamp**: the time you made the request (HKTtime zone), with a  **millisecond** value. Such as: 1569392170954. Including this value in the query request helps prevent third parties from intercepting your request.
 * Required and optional parameters (Params): each method has a set of required and optional parameters to define the API call. You can see these parameters and their meanings in the description of each method. Please be aware that the parameters of each method need to be signed.
 * Signature (**Sign**): the value calculated by a signature to ensure that the signature is valid and not tampered with.
 
