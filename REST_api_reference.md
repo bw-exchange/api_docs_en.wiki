@@ -1,6 +1,6 @@
 # API Reference
 
-#### For the signature rules, please refer to [the signature rules specification document](https://github.com/bw-exchange/api_docs_cn/wiki/REST-API-%E7%AD%BE%E5%90%8D%E8%AE%A4%E8%AF%81(%E9%87%8D%E8%A6%81%EF%BC%8C%E8%AF%B7%E4%BB%94%E7%BB%86%E9%98%85%E8%AF%BB))
+#### For the signature rules, please refer to [the signature rules specification document](https://github.com/bw-exchange/api_docs_en/wiki/REST_authentication)
 
 
 ### The interface list
