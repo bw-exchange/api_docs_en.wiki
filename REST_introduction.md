@@ -7,11 +7,11 @@ BW provides users with a complete set of API, can help users quickly access to t
 * Non-mainland Chinese users:https://www.bw.com/
 
 #### 2.The functionality REST API provides
-* The market
-* Trade type information
-* Trading
-* Account information
-* Deposit and withdrawal
+* [The market](https://github.com/bw-exchange/api_docs_en/wiki/REST_api_reference#the-market)
+* [Trade type information](https://github.com/bw-exchange/api_docs_en/wiki/REST_api_reference#trade-type-information)
+* [Trading](https://github.com/bw-exchange/api_docs_en/wiki/REST_api_reference#account-information)
+* [Account information](https://github.com/bw-exchange/api_docs_en/wiki/REST_api_reference#trading)
+* [Deposit and withdrawal](https://github.com/bw-exchange/api_docs_en/wiki/REST_api_reference#deposit-and-withdrawal)
 
 #### 3.Notes:
 
