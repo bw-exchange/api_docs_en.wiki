@@ -1,9 +1,7 @@
 
 WebSocket protocol is a new network protocol based on TCP. It realizes the full duplex communication between the client and the server on a single TCP connection, and the server actively sends information to the client, reducing the unnecessary overhead such as frequent authentication. It has two biggest advantage :
 * Header data requested by both parties is very small, only about 2 Bytes
-* The server no longer passively receives the client's request and then returns the data, but actively pushes the new data to the client.
-
-The advantages brought by the above WebSocket protocol make it very suitable for the real-time interface of digital currency quotation and trading
+* The server no longer passively receives the client's request and then returns the data, but actively pushes the new data to the client.The advantages brought by the above WebSocket protocol make it very suitable for the real-time interface of digital currency quotation and trading
 
 ### 1.Address 
 * Mainland China users: wss://kline.bw.io/websocket
