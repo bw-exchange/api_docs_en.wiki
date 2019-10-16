@@ -4,7 +4,7 @@ WebSocket protocol is a new network protocol based on TCP. It realizes the full 
 * The server no longer passively receives the client's request and then returns the data, but actively pushes the new data to the client.The advantages brought by the above WebSocket protocol make it very suitable for the real-time interface of digital currency quotation and trading
 
 ### 1.Address 
-* Mainland China users: wss://kline.bw.io/websocket
+* Mainland Chinese users: wss://kline.bw.io/websocket
 * Non-mainland Chinese users: wss://kline.bw.com/websocket
 ### 2.Subscribe instructions
 * Data that supports subscriptions: KLine, Market Depth, Trade, Ticker.
