@@ -308,6 +308,7 @@
 #### Interface type: POST
 #### Interface URL: /exchange/fund/controller/website/fundcontroller/findbypage
 #### Authentication: Y
+#### Rate limit: 1 requests per 2 seconds
 
 #### Request parameters:
 
@@ -346,6 +347,7 @@
 #### Interface type: POST
 #### Interface URL: /exchange/entrust/controller/website/EntrustController/addEntrust
 #### Authentication: Y
+#### Rate limit: 4 requests per 2 seconds
 
 #### Request parameters:
 
@@ -378,7 +380,7 @@
 #### Interface type: POST
 #### Interface URL: /exchange/entrust/controller/website/EntrustController/cancelEntrust
 #### Authentication: Y
-
+#### Rate limit: 4 requests per 2 seconds
 
 #### Request parameters:
 
@@ -406,6 +408,7 @@
 #### Interface type: GET
 #### Interface URL: /exchange/entrust/controller/website/EntrustController/getEntrustById
 #### Authentication: Y
+#### Rate limit: 6 requests per 2 seconds
 
 #### Example:
 ```
@@ -452,7 +455,7 @@ https://www.bw.com/exchange/entrust/controller/website/EntrustController/getEntr
 #### Interface type: GET
 #### Interface URL: /exchange/entrust/controller/website/EntrustController/getUserEntrustRecordFromCacheWithPage
 #### Authentication: Y
-
+#### Rate limit: 4 requests per 2 seconds
 
 #### Example:
 ```
@@ -508,6 +511,7 @@ https://www.bw.com/exchange/entrust/controller/website/EntrustController/getUser
 #### Interface type: GET
 #### Interface URL: /exchange/entrust/controller/website/EntrustController/getUserEntrustList
 #### Authentication: Y
+#### Rate limit: 4 requests per 2 seconds
 
 #### Example:
 ```
